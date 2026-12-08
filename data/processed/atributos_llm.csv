@@ -9477,3 +9477,11 @@ id,tipo_unidad,vista,area_techada_m2,area_libre_m2,requiere_remodelacion,urgenci
 193629987,flat,ninguna,,,False,False,,17.0
 194088697,flat,ninguna,,,False,False,,17.0
 194717913,flat,ninguna,82.0,,False,False,,2.0
+191175752,flat,parque,,,False,False,0.0,
+191175665,flat,parque,,,False,False,,5.0
+194720481,flat,ninguna,98.0,,False,False,,
+191155296,duplex,mar,,,False,False,,
+191141675,flat,ciudad,,,True,True,,
+189662311,flat,ciudad,100.0,,False,False,10.0,6.0
+194720484,flat,ninguna,,,False,False,,5.0
+194720483,flat,ninguna,,,False,False,,5.0
