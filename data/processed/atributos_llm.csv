@@ -10318,3 +10318,9 @@ id,tipo_unidad,vista,area_techada_m2,area_libre_m2,requiere_remodelacion,urgenci
 186964415,flat,ninguna,,,False,False,0.0,1.0
 193703639,flat,ninguna,69.7,,False,False,,17.0
 194745067,flat,mar,38.0,,False,False,,4.0
+186888307,flat,ninguna,,,False,False,8.0,3.0
+194736395,flat,ninguna,,,False,False,,3.0
+191204844,flat,ninguna,,,False,False,,2.0
+194745074,flat,parque,60.0,,False,False,,2.0
+194749924,flat,parque,125.0,,True,True,,2.0
+194749917,flat,parque,,,False,False,,7.0
