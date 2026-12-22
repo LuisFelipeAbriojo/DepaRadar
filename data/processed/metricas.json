@@ -1,10 +1,10 @@
 {
-  "avisos_venta": 1034,
-  "avisos_alquiler": 877,
-  "error_mediano_venta_pct": 8.9,
+  "avisos_venta": 1015,
+  "avisos_alquiler": 886,
+  "error_mediano_venta_pct": 9.3,
   "error_mediano_alquiler_pct": 12.6,
-  "oportunidades": 123,
+  "oportunidades": 147,
   "error_mediana_distrito_pct": 13.2,
-  "fuente": "infocasas_2026-12-20.csv",
-  "fecha_datos": "2026-12-20"
+  "fuente": "infocasas_2026-12-22.csv",
+  "fecha_datos": "2026-12-22"
 }
